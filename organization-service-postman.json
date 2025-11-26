@@ -1,0 +1,87 @@
+{
+  "info": {
+    "name": "Organization Service API",
+    "schema": "[https://schema.getpostman.com/json/collection/v2.1.0/collection.json](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)"
+  },
+  "item": [
+    {
+      "name": "Create Organization",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": {  "name": "ABC Pvt Ltd","email": "[abc@gmail.com](mailto:abc@gmail.com)","phone": "9876543210", "businessType": "IT"}
+    },
+    "url": {
+      "raw": "http://localhost:8080/api/organizations",
+      "protocol": "http",
+      "host": ["localhost"],
+      "port": "8080",
+      "path": ["api", "organizations"]
+    }
+    }
+  },
+    {
+      "name": "Get All Organizations",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8080/api/organizations",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "organizations"]
+        }
+      }
+    },
+    {
+      "name": "Get Organization By ID",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8080/api/organizations/:id",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "organizations", ":id"]
+        }
+      }
+    },
+    {
+      "name": "Update Organization",
+      "request": {
+        "method": "PUT",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": {  "name": "Updated Name",  "email": "[newmail@gmail.com](mailto:newmail@gmail.com)",  "phone": "9876543210", "businessType": "Tech"}
+    },
+    "url": {
+      "raw": "http://localhost:8080/api/organizations/:id",
+      "protocol": "http",
+      "host": ["localhost"],
+      "port": "8080",
+      "path": ["api", "organizations", ":id"]
+    }
+    }
+  },
+    {
+      "name": "Soft Delete Organization",
+      "request": {
+        "method": "DELETE",
+        "url": {
+          "raw": "http://localhost:8080/api/organizations/:id",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "organizations", ":id"]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+package com.example.organizers;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class OrganizersApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
